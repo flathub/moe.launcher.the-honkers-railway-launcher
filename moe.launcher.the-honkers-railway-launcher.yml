@@ -56,8 +56,8 @@ modules:
         for f in *; do [[ " $keep " =~ " $f " ]] || rm -f "$f"; done
     sources:
       - type: archive
-        url: https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.55.0.tar.xz
-        sha256: 457fdb04dc8728e007d4688695e6912e6f680727920f2a40bf11eacc17505357
+        url: https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz
+        sha256: e47d8a27b093a7f1c3bb7dd0b11af9a9f187b14b62349033f45e7e3c7ad15725
         x-checker-data:
           type: anitya
           project-id: 5350
@@ -80,8 +80,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/protocolbuffers/protobuf.git
-        commit: 2c74169b34066ceb8ddb6b882fcb3fb32d737a55
-        tag: v36.2
+        commit: cd9ea386b0feb3983d4e9ea59bd5c07bd36f8183
+        tag: v37.1
         x-checker-data:
           type: json
           url: https://api.github.com/repos/protocolbuffers/protobuf/releases/latest
